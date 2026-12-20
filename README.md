@@ -67,4 +67,4 @@ Five Claude Code plugins from the same workshop. Most share one habit: *let a de
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
